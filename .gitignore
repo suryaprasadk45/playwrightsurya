@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment credentials
+.env
+
+# Test reports
+allure-results/
+allure-report/
+test-results/
+
+# Debug files
+playwright-report/
+*.log
