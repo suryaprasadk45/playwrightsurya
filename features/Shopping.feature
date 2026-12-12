@@ -14,4 +14,11 @@ Feature: Shopping application
     Given the user is logged in
     When the user adds "iphone 13 pro" to the cart
     And the user completes checkout with valid details
-    Then the order confirmation should be displayed
+    Then the order confirmation should be displayed 
+
+     Scenario: Place an order successfully
+    Given the user is logged in
+    When the user adds "iphone 13 pro" to the cart
+    And the user completes checkout with valid details
+    Then the order confirmation should be displayed 
+    
