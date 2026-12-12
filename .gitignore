@@ -13,4 +13,5 @@ test-results/
 
 # Debug files
 playwright-report/
+reports/
 *.log
