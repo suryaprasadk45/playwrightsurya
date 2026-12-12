@@ -1,14 +1,20 @@
+
 const { Before, After, setDefaultTimeout } = require('@cucumber/cucumber');
 const { chromium } = require('playwright');
-require('dotenv').config(); // Load values from .env.
+require('dotenv').config();
 
-setDefaultTimeout(30000); // Give each step up to 30 seconds.
+setDefaultTimeout(30000);
 
 Before(async function () {
-  this.browser = await chromium.launch({ headless: false }); // Open browser.
-  this.page = await this.browser.newPage(); // Open a tab.
+  this.browser = await chromium.launch({
+    headless: !!process.env.CI
+  });
+
+  this.page = await this.browser.newPage();
 });
 
 After(async function () {
-  await this.browser.close(); // Close browser.
+  if (this.browser) {
+    await this.browser.close();
+  }
 });
