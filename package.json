@@ -1,17 +1,26 @@
+
 {
   "name": "eshop",
   "version": "1.0.0",
-  "description": "",
+  "description": "Playwright Cucumber BDD Automation Framework",
   "main": "index.js",
   "scripts": {
-    "test": "cucumber-js"
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --publish-quiet"
   },
-  "keywords": [],
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "automation"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3",
     "playwright": "^1.66.0"
   },
   "dependencies": {

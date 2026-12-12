@@ -1,25 +1,55 @@
+
 # Eshop Playwright Cucumber Project
 
-A small UI automation project using Playwright, Cucumber, and Gherkin.
+A UI automation framework using Playwright, JavaScript, Cucumber, and Gherkin (BDD).
 
-## Run the tests
+## Technologies Used
+
+- Playwright
+- JavaScript
+- Cucumber BDD
+- Gherkin
+- Git and GitHub
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/suryaprasadk45/playwrightsurya.git
+```
+
+Install dependencies:
 
 ```bash
 npm install
-npx playwright install chromium
-npm test
-
 ```
 
-## Project structure
+Install Chromium:
 
-- `features/` — Gherkin scenarios
-- `features/step-definitions/` — code for each scenario step
-- `features/support/` — browser setup
-- `pages/` — page objects
+```bash
+npx playwright install chromium
+```
 
-## Scenarios
+## Run Tests
 
-- Log in
-- Add a product to the cart
-- Place an order
+```bash
+npm test
+```
+
+## Project Structure
+
+- `features/` - Gherkin feature files
+- `features/step-definitions/` - Step definitions
+- `features/support/` - Browser setup and configuration
+- `pages/` - Page Object Model classes
+
+## Test Scenarios
+
+- User Login
+- Add Product to Cart
+- Place an Order
+
+## Author
+
+Surya Prasad
