@@ -1,0 +1,38 @@
+{
+  "name": "biotime-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --config cucumber.json",
+    "test:login": "cucumber-js --config cucumber.json --profile login",
+    "test:login:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile login",
+    "test:dashboard": "cucumber-js --config cucumber.json --profile dashboard",
+    "test:dashboard:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile dashboard",
+    "test:company": "cucumber-js --config cucumber.json --profile company",
+    "test:company:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile company",
+    "test:employee": "cucumber-js --config cucumber.json --profile employee",
+    "test:employee:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile employee",
+    "test:device": "cucumber-js --config cucumber.json --profile device",
+    "test:device:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile device",
+    "test:reports": "cucumber-js --config cucumber.json --profile reports",
+    "test:reports:headed": "set HEADLESS=false&& cucumber-js --config cucumber.json --profile reports",
+    "test:smoke": "cucumber-js --config cucumber.json --tags \"@smoke\"",
+    "test:regression": "cucumber-js --config cucumber.json --tags \"@regression\"",
+    "report": "node utils/generate-report.js",
+    "playwright:install": "playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "cucumber-html-reporter": "^7.2.1",
+    "dotenv": "^18.0.10",
+    "playwright": "^1.66.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "default": {
+    "paths": ["features/**/*.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "login": {
+    "paths": ["features/Login.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "dashboard": {
+    "paths": ["features/Dashboard.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "company": {
+    "paths": ["features/Company.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "employee": {
+    "paths": ["features/Employee.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "device": {
+    "paths": ["features/Device.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  },
+  "reports": {
+    "paths": ["features/Reports.feature"],
+    "require": ["features/support/**/*.js", "features/step-definitions/**/*.js"],
+    "format": ["progress", "json:reports/cucumber-report.json"],
+    "publishQuiet": true
+  }
+}
